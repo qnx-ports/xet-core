@@ -76,3 +76,19 @@ pyo3 = { version = "0.29", features = ["auto-initialize"] }
 inherits = "dev"
 debug = true
 opt-level = 3
+
+[patch.crates-io]
+libc = { git = "https://github.com/qnx-ports/libc-rs", branch = "qnx-0.2.190" }
+cc = { git = "https://github.com/qnx-ports/cc-rs", branch = "qnx-1.2.62" }
+socket2 = { git = "https://github.com/qnx-ports/socket2-rs", branch = "qnx-0.6.5" }
+target-lexicon = { git = "https://github.com/qnx-ports/target-lexicon", branch = "qnx-0.13.5" }
+getrandom = { git = "https://github.com/qnx-ports/getrandom-rs", branch = "qnx-0.3.4" }
+getrandom2 = { package="getrandom", git = "https://github.com/qnx-ports/getrandom-rs", branch = "qnx-0.2.17" }
+getrandom3 = { package="getrandom", git = "https://github.com/qnx-ports/getrandom-rs", branch = "qnx-0.4.3" }
+rustix = { git = "https://github.com/qnx-ports/rustix", branch = "qnx-1.1.5" }
+ring = { git = "https://github.com/qnx-ports/ring-rs", branch = "qnx-0.17.16000" }
+errno = { git = "https://github.com/qnx-ports/rust-errno", branch = "qnx-0.3.13" }
+tokio = { git = "https://github.com/qnx-ports/tokio", branch = "qnx-1.54.1" }
+signal-hook = { git = "https://github.com/qnx-ports/signal-hook", branch = "qnx-registry-v1.4.8" }
+mio = { git = "https://github.com/qnx-ports/mio", branch = "qnx-v1.2.4" }
+inventory = { git = "https://github.com/qnx-ports/inventory", branch = "qnx-0.3.25" }

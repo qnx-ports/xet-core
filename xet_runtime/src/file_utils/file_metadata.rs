@@ -39,7 +39,7 @@ pub fn set_file_metadata<P: AsRef<Path>>(path: P, metadata: &Metadata, match_own
             let uid = metadata.uid();
             let gid = metadata.gid();
             unsafe {
-                libc::chown(c_path.as_ptr(), uid, gid);
+                libc::chown(c_path.as_ptr(), uid as libc::uid_t, gid as libc::gid_t);
             }
         }
 
